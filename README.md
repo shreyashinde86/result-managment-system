@@ -9,4 +9,7 @@
   -admin login
   -student management
 
-  
+  ## technologies used
+  -HTML
+  -CSS
+  -PHP
